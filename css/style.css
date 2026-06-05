@@ -1,0 +1,10 @@
+.form-control:focus{
+    box-shadow: none;
+}
+.product img{
+    height: 200px;
+    object-fit: contain;
+}
+#productDescription{
+    height: 100px; 
+}

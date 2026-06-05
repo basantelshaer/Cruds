@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <section>
+     <div class="container bg-light">
+        <div class="row">
+            <div class="col-md-6 mx-auto pt-3">
+            <input type="text" oninput="searchProduct()" class="form-control" id="productSearch" placeholder="name@example.com">
+            </div>
+        </div>
+     </div>
+    </section>
+    <section>
+        <div class="container bg-light">
+            <div class="row py-2">
+                <div class="col-md-12 mx-auto">
+                    <h1 class="text-center">Crud System</h1>
+
+                    <div class="form-floating mb-3">
+                        <input oninput="validationName()" type="text" class="form-control" id="productname" placeholder="name@example.com">
+                        <label for="productname">Product Name</label>
+                        <p class="alert alert-danger mt-2 d-none" id="nameAlert">Name must contain 3 to 50 letters or numbers only</p>
+                    </div>
+
+                    <div class="form-floating mb-3">
+                        <input oninput="validationPrice()" type="text" class="form-control" id="productPrice" placeholder="name@example.com">
+                        <label for="productPrice">Product Price</label>
+                        <p class="alert alert-danger mt-2 d-none" id="priceAlert">Price must contain numbers only and cannot start with 0</p>
+                    </div>
+
+                    <div class="form-floating mb-3">
+                        <input  oninput="validationCategory()" list="Categories" type="text" class="form-control" id="productCategory" placeholder="name@example.com">
+                        <label for="productCategory">product category</label>
+                        <p class="alert alert-danger mt-2 d-none" id="categoryAlert">Category must contain letters only from 3 to 30 characters</p>
+                        <datalist id="Categories">
+                            <option value="Tv">
+                            <option value="Mobile">
+                            <option value="Laptop">
+                            <option value="Screens">
+                            <option value="Electronics">
+                        </datalist>
+                    </div>
+
+                    <div class="form-floating mb-3">
+                        <textarea oninput="validationDesc()" class="form-control" id="productDescription" placeholder="name@example.com"></textarea>
+                        <label for="productDescription">Product description</label>
+                         <p class="alert alert-danger mt-2 d-none" id="descAlert">Description must be between 10 and 200 characters</p>
+                    </div>
+
+                    <div class="form-floating mb-3">
+                        <input type="file" class="form-control" id="productimage" placeholder="name@example.com">
+                        <label for="productimage">Product image</label>
+                    </div>
+
+                    <button onclick="addProduct()" type="button" class="btn btn-primary" id="addBtn">
+                        Add Product
+                    </button>
+
+                    <button onclick="saveUpdate()"type="button" class="btn btn-warning d-none" id="updateBtn">
+                        Update Product
+                    </button>
+                
+                </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container bg-light">
+            <div class="row" id="my-row">
+               
+        </div>
+        </div>
+    </section>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
